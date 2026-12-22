@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22T00:35:31.831Z",
+  "version": "2026-12-22T00:47:11.589Z",
   "updatedBy": "문숙",
   "updateNote": "2026. 12. 22. 데이터 업데이트",
   "trips": [
@@ -226,8 +226,8 @@
         ""
       ],
       "id": 1797495930639,
-      "tripDate": "2027-01-05",
-      "endDate": "2027-01-05",
+      "tripDate": "2026-12-29",
+      "endDate": "2026-12-29",
       "docNo": "PCSI",
       "vehicle": "2559",
       "destination": "한일화학공업(주)",
@@ -259,8 +259,8 @@
         ""
       ],
       "id": 1797495858017,
-      "tripDate": "2027-01-05",
-      "endDate": "2027-01-05",
+      "tripDate": "2026-12-29",
+      "endDate": "2026-12-29",
       "docNo": "PCSI",
       "vehicle": "2559",
       "destination": "에스케이온㈜서산공장",
@@ -13116,6 +13116,23 @@
     }
   ],
   "schedules": [
+    {
+      "id": "SCH-1797900246562",
+      "type": "leave",
+      "date": "2027-01-25",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-26",
+      "name": "연가",
+      "label": "연가",
+      "people": [
+        "유황준"
+      ],
+      "members": [
+        "유황준"
+      ],
+      "allMembers": false,
+      "confirmed": true
+    },
     {
       "id": "SCH-1795764348997",
       "type": "other",
