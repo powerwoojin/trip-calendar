@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-28T01:56:28.968Z",
+  "version": "2026-12-29T08:27:22.555Z",
   "updatedBy": "문숙",
-  "updateNote": "2026. 12. 28. 데이터 업데이트",
+  "updateNote": "2026. 12. 29. 데이터 업데이트",
   "trips": [
     {
       "outlet": "PCSI",
@@ -660,39 +660,6 @@
       "docNo": "PCSI",
       "vehicle": "5881",
       "destination": "제이아이금속㈜ 서산지점",
-      "task": "PCSI",
-      "round": 1
-    },
-    {
-      "outlet": "PCSI",
-      "testItem": "PCSI",
-      "planMonth": "2027-01",
-      "region": "충남 서산",
-      "owner": "이수현",
-      "note": "",
-      "siteCode": "170840",
-      "siteAddr": "충청남도 서산시 성연면 신당1로 105-1 동희오토(주)",
-      "risk": false,
-      "longPending": false,
-      "techSupport": false,
-      "pcsi": true,
-      "status": "planned",
-      "completedAt": "",
-      "resultNote": "",
-      "members": [
-        "조성수",
-        "한동우",
-        "이수현",
-        "",
-        "",
-        ""
-      ],
-      "id": 1797252644065,
-      "tripDate": "2027-01-05",
-      "endDate": "2027-01-05",
-      "docNo": "PCSI",
-      "vehicle": "5881",
-      "destination": "동희오토㈜",
       "task": "PCSI",
       "round": 1
     },
